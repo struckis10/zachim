@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8" />
+  <title>ĻOTI GLĪTA MĀJASLAPA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="monkey-bg"></div>
+  <div class="noise"></div>
+
+  <section class="card">
+    <h1>ZAĶIII 😘💋</h1>
+    <p> wutfuq is dat</p>
+
+    <a href="#" class="btn" id="open">Cienājies</a>
+  </section>
+
+  <footer>© pashol nahuj blad</footer>
+
+  <div class="monkey-jump" id="monkey"></div>
+
+  <script>
+    const btn = document.getElementById('open');
+    const monkey = document.getElementById('monkey');
+
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      monkey.style.display = 'block';
+
+      setTimeout(() => {
+        monkey.style.display = 'none';
+      }, 1500);
+    })
+  </script>
+
+</body>
+</html>
